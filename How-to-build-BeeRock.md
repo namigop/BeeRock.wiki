@@ -9,3 +9,6 @@ Prerequisites : Install **.NET 7 SDK**
 If you don't want to install Rider or VS, you can also run
 
 `dotnet build /path/to/BeeRock.csproj`
+
+
+Note: If you want to build on a Mac or Linux please use Rider or the command line  
