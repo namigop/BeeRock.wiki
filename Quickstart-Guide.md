@@ -1,5 +1,3 @@
-# Create mock implementations of REST services based on swagger/open api doc
-
 ### Mocking a service in 2 quick steps
 
 1. Enter the swagger doc URL or file path. Optionally, enter the port number (if you don't like the default value)
