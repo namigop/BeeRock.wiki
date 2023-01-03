@@ -5,7 +5,7 @@
 
 ![add a swagger doc url or file path!](https://github.com/namigop/BeeRock/blob/main/docs/AddNewService.png "Add a swagger do")
 
-#### Service is now up and running.
+3. Service is now up and running.
 
 - (top left menu) Click the globe icon to mock another rest service
 - (top left menu) Click the log button to view the HTTP logs and see request and responses
