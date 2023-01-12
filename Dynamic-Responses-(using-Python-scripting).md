@@ -10,6 +10,9 @@ Once, the service is added, select the route you would like to edit.  The editor
 <img src="https://user-images.githubusercontent.com/1221711/211964276-4e260107-9820-4ee2-9d34-700e482197f2.png" alt="drawing" width="1024px"/>
 
 1) You can access variables within the python one-line expressions
+
+`Note that the "id" field is Pascal-cased to "Id" when accessed from the python expression`
+
 2) You can write some logic 
 3) You can also call .NET libraries
 
