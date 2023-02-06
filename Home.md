@@ -11,4 +11,5 @@ On this page you will find useful guides on how to make the best use of BeeRock!
 6. [Dynamic Responses using Python expressions](https://github.com/namigop/BeeRock/wiki/Dynamic-Responses-Using-Python-expressions)
 7. [Parameterizing HTTP responses](https://github.com/namigop/BeeRock/wiki/Parameterizing-HTTP-Responses)
 8. [Dynamic HTTP Request Matching](https://github.com/namigop/BeeRock/wiki/Dynamic-HTTP-Request-Matching)
+9. [Mocking HTTP Responses that do not Follow Swagger Spec](https://github.com/namigop/BeeRock/wiki/Mocking-HTTP-Responses-that-Do-Not-Follow-the-Swagger-Document)
  
