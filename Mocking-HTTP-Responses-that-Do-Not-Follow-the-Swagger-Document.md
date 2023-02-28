@@ -12,7 +12,7 @@ that returns this HTTP response as defined in the swagger doc
 However, suppose that in reality, the service is actually sending key-value pairs instead of json,  you can tell BeeRock to ignore the response defined in the swagger doc by calling the below expression
 
     <<bee.Context.Response.SetAsPassThrough()>>
-    <<bee.Context.Response.SetContentType("text/plain")>>
+    <<headers.Response.Add("Content-Type", "text/plain")>>
     <<bee.Context.Response.SetStatusCode(200)>>
 
 
