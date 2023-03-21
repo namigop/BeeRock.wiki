@@ -1,4 +1,4 @@
-# Steps to install BeeRock
+# Steps to run BeeRock
 
 
 ## Windows
